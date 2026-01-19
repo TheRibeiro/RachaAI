@@ -25,14 +25,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR">
-      <body className={`${inter.className} bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-50 min-h-screen pb-20`}>
-        {/* Simple Header for MVP */}
-        <header className="fixed top-0 left-0 right-0 h-14 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 flex items-center justify-center z-50 px-4">
-          <h1 className="font-bold text-xl tracking-tight">Racha<span className="text-blue-600">AI</span></h1>
+      <body className={`${inter.className} bg-background text-foreground min-h-screen pb-20`}>
+        {/* Premium Header */}
+        <header className="fixed top-0 left-0 right-0 h-16 bg-primary dark:bg-primary shadow-lg shadow-red-900/20 z-50 flex items-center justify-center px-4">
+          <div className="w-full max-w-2xl flex justify-between items-center">
+            <h1 className="font-extrabold text-2xl tracking-tighter text-white">
+              Racha<span className="text-secondary">AI</span>
+            </h1>
+            {/* Optional: Add Profile/Menu Icon here later */}
+          </div>
         </header>
 
-        {/* Main Content Area - calculated padding for header */}
-        <main className="pt-16 px-4 md:max-w-2xl md:mx-auto">
+        {/* Main Content Area */}
+        <main className="pt-20 px-4 md:max-w-2xl md:mx-auto">
           {children}
         </main>
       </body>
